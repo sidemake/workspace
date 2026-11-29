@@ -75,7 +75,7 @@
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
   }
-  button, input { font: inherit; color: inherit; }
+  button, input, textarea { font: inherit; color: inherit; }
   button { cursor: pointer; }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 
@@ -136,14 +136,14 @@
     display: grid; place-items: center;
   }
   .del svg { width: 14px; height: 14px; }
-  .add { display: flex; align-items: center; border-bottom: 1px solid var(--rule-strong); }
-  .add input {
-    flex: 1; min-width: 0; height: 52px; padding: 0;
-    background: none; border: 0; outline: none;
+  .add { display: flex; align-items: flex-end; border-bottom: 1px solid var(--rule-strong); }
+  .add textarea {
+    display: block; flex: 1; min-width: 0; height: 52px; max-height: 40vh; padding: 14px 0; margin: 0;
+    background: none; border: 0; outline: none; resize: none; overflow-y: auto;
   }
-  .add input::placeholder { color: var(--ink-3); }
+  .add textarea::placeholder { color: var(--ink-3); }
   .add button {
-    flex: none; height: 36px; padding: 0 14px;
+    flex: none; height: 36px; padding: 0 14px; margin: 0 0 8px 8px;
     background: var(--accent); color: var(--on-accent);
     border: 0; border-radius: 18px; font-size: 14px; font-weight: 500;
   }
@@ -289,7 +289,7 @@
       <p class="lede" id="task-summary"></p>
       <ul class="tasks" id="tasks"></ul>
       <form class="add" id="add-form" autocomplete="off">
-        <input id="add-input" type="text" placeholder="할 일 적기" aria-label="새 할 일" maxlength="120" enterkeyhint="done">
+        <textarea id="add-input" rows="1" placeholder="할 일 적기" aria-label="새 할 일. 여러 줄을 넣으면 줄마다 하나씩 등록됩니다." maxlength="2000" enterkeyhint="done"></textarea>
         <button type="submit">추가</button>
       </form>
       <p class="note" id="storage-note" hidden>이 브라우저에서는 저장할 수 없어, 창을 닫으면 할 일이 사라집니다.</p>
@@ -445,9 +445,34 @@
       : done === 0 ? `오늘 할 일이 ${total}개 있습니다.`
       : `할 일 ${total}개 중 ${done}개를 끝냈습니다.`;
   }
-  function addTask(text) {
-    tasks.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), text, done: false, created: dayKey(new Date()) });
+  function addTasks(texts) {
+    const day = dayKey(new Date()), stamp = Date.now().toString(36);
+    texts.forEach((text, i) => tasks.push({ id: stamp + i.toString(36) + Math.random().toString(36).slice(2, 6), text, done: false, created: day }));
     writeTasks(); renderTasks();
+  }
+  // 여러 줄을 한꺼번에 넣으면 줄마다 할 일 하나로 나눈다. 이때 앞에 붙은 순번(1. 2. 3.)과 글머리 기호는 뗀다.
+  function splitTasks(raw) {
+    let lines = raw.split(/\r\n?|\n|\u2028/).map((s) => s.trim()).filter(Boolean);
+    if (lines.length === 1) lines = splitNumbered(lines[0]);
+    if (lines.length < 2) return lines;
+    let next = 1;
+    return lines.map((line) => {
+      const m = line.match(/^(\d{1,2})[.)]\s+/);
+      // 순번은 1부터 차례로 이어질 때만 뗀다("11. 30. 회의" 같은 날짜는 그대로 둔다).
+      if (m && Number(m[1]) === next) { next += 1; return line.slice(m[0].length); }
+      return line.replace(/^[-•·*□○☐▪]\s+/, '').replace(/^\[[ xX]?\]\s+/, '');
+    }).map((s) => s.trim()).filter(Boolean);
+  }
+  // 줄바꿈 없이 "1. 가 2. 나 3. 다"처럼 한 줄에 적은 순번 목록도 나눈다.
+  function splitNumbered(line) {
+    if (!/^1[.)]\s/.test(line)) return [line];
+    const cuts = [];
+    let next = 1;
+    for (const m of line.matchAll(/(^|\s)(\d{1,2})[.)]\s+(?=\S)/g)) {
+      if (Number(m[2]) === next) { cuts.push(m.index + m[1].length); next += 1; }
+    }
+    if (cuts.length < 2) return [line];
+    return cuts.map((start, i) => line.slice(start, cuts[i + 1]).trim());
   }
   function toggleTask(id) {
     const t = tasks.find((x) => x.id === id);
@@ -473,12 +498,25 @@
     if (lastDeleted) { tasks.splice(Math.min(lastDeleted.index, tasks.length), 0, lastDeleted.task); writeTasks(); renderTasks(); }
     clearTimeout(toastTimer); hideToast();
   });
+  const addInput = $('#add-input');
+  function fitAddInput() { addInput.style.height = 'auto'; addInput.style.height = addInput.value ? addInput.scrollHeight + 'px' : ''; }
+  addInput.addEventListener('input', fitAddInput);
+  // 엔터는 등록, Shift+엔터는 줄바꿈. 한글 조합이 끝난 뒤에 등록되도록 줄바꿈 입력 시점에 처리한다.
+  let softBreak = false;
+  addInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') softBreak = e.shiftKey; });
+  addInput.addEventListener('beforeinput', (e) => {
+    if (e.inputType !== 'insertLineBreak' && e.inputType !== 'insertParagraph') return;
+    const soft = softBreak; softBreak = false;
+    if (soft) return;
+    e.preventDefault();
+    setTimeout(() => $('#add-form').requestSubmit(), 0);
+  });
   $('#add-form').addEventListener('submit', (e) => {
     e.preventDefault();
-    const input = $('#add-input');
-    const text = input.value.trim();
-    if (text) addTask(text);
-    input.value = '';
+    const items = splitTasks(addInput.value);
+    if (items.length) addTasks(items);
+    addInput.value = '';
+    fitAddInput();
   });
 
   /* ================= 데이터 읽기 ================= */
