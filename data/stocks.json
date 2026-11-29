@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:55+09:00",
+ "updated": "2026-11-30T08:59+09:00",
  "items": [
   {
    "code": "100220",
@@ -8,7 +8,7 @@
    "price": 4995,
    "change": 0,
    "change_pct": 0.0,
-   "traded_at": "2026-11-30T08:55:21+09:00",
+   "traded_at": "2026-11-30T08:59:39+09:00",
    "status": "PREOPEN",
    "source": "naver"
   },
@@ -19,7 +19,7 @@
    "price": 179100,
    "change": 0,
    "change_pct": 0.0,
-   "traded_at": "2026-11-30T08:55:22+09:00",
+   "traded_at": "2026-11-30T08:59:39+09:00",
    "status": "PREOPEN",
    "source": "naver"
   },
@@ -30,7 +30,7 @@
    "price": 1110000,
    "change": 0,
    "change_pct": 0.0,
-   "traded_at": "2026-11-30T08:55:23+09:00",
+   "traded_at": "2026-11-30T08:59:40+09:00",
    "status": "PREOPEN",
    "source": "naver"
   },
@@ -41,7 +41,7 @@
    "price": 2870,
    "change": 0,
    "change_pct": 0.0,
-   "traded_at": "2026-11-30T08:55:24+09:00",
+   "traded_at": "2026-11-30T08:59:41+09:00",
    "status": "PREOPEN",
    "source": "naver"
   },
@@ -52,7 +52,7 @@
    "price": 4395,
    "change": 0,
    "change_pct": 0.0,
-   "traded_at": "2026-11-30T08:55:24+09:00",
+   "traded_at": "2026-11-30T08:59:42+09:00",
    "status": "PREOPEN",
    "source": "naver"
   },
@@ -63,7 +63,7 @@
    "price": 55300,
    "change": 0,
    "change_pct": 0.0,
-   "traded_at": "2026-11-30T08:55:25+09:00",
+   "traded_at": "2026-11-30T08:59:42+09:00",
    "status": "PREOPEN",
    "source": "naver"
   }
