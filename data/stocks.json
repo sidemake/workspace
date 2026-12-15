@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:38+09:00",
+ "updated": "2026-12-15T14:01+09:00",
  "items": [
   {
    "code": "100220",
@@ -8,7 +8,7 @@
    "price": 5240,
    "change": 0,
    "change_pct": 0.0,
-   "traded_at": "2026-12-15T13:38:23+09:00",
+   "traded_at": "2026-12-15T14:00:23+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -16,10 +16,10 @@
    "code": "005930",
    "name": "삼성전자",
    "market": "KOSPI",
-   "price": 169800,
-   "change": -5700,
-   "change_pct": -3.25,
-   "traded_at": "2026-12-15T13:38:22+09:00",
+   "price": 169900,
+   "change": -5600,
+   "change_pct": -3.19,
+   "traded_at": "2026-12-15T14:00:24+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -27,10 +27,10 @@
    "code": "000660",
    "name": "SK하이닉스",
    "market": "KOSPI",
-   "price": 1117000,
-   "change": -74000,
-   "change_pct": -6.21,
-   "traded_at": "2026-12-15T13:38:23+09:00",
+   "price": 1126000,
+   "change": -65000,
+   "change_pct": -5.46,
+   "traded_at": "2026-12-15T14:01:00+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -38,10 +38,10 @@
    "code": "032620",
    "name": "GC메디아이",
    "market": "KOSDAQ",
-   "price": 3105,
-   "change": 15,
-   "change_pct": 0.49,
-   "traded_at": "2026-12-15T13:38:20+09:00",
+   "price": 3100,
+   "change": 10,
+   "change_pct": 0.32,
+   "traded_at": "2026-12-15T14:00:21+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -52,7 +52,7 @@
    "price": 4080,
    "change": -275,
    "change_pct": -6.31,
-   "traded_at": "2026-12-15T13:38:21+09:00",
+   "traded_at": "2026-12-15T14:00:22+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -60,10 +60,10 @@
    "code": "189300",
    "name": "인텔리안테크",
    "market": "KOSDAQ",
-   "price": 61000,
-   "change": -2400,
-   "change_pct": -3.79,
-   "traded_at": "2026-12-15T13:38:22+09:00",
+   "price": 61700,
+   "change": -1700,
+   "change_pct": -2.68,
+   "traded_at": "2026-12-15T14:00:23+09:00",
    "status": "OPEN",
    "source": "naver"
   }
