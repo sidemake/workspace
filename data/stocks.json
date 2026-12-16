@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:35+09:00",
+ "updated": "2026-12-16T20:00+09:00",
  "items": [
   {
    "code": "100220",
@@ -8,19 +8,19 @@
    "price": 5250,
    "change": 10,
    "change_pct": 0.19,
-   "traded_at": "2026-12-16T16:35:23+09:00",
-   "status": "OPEN",
+   "traded_at": "2026-12-16T20:00:26+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
    "code": "005930",
    "name": "삼성전자",
    "market": "KOSPI",
-   "price": 174100,
-   "change": 2400,
-   "change_pct": 1.4,
-   "traded_at": "2026-12-16T16:35:22+09:00",
-   "status": "OPEN",
+   "price": 174800,
+   "change": 3100,
+   "change_pct": 1.81,
+   "traded_at": "2026-12-16T19:59:59+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
@@ -30,41 +30,41 @@
    "price": 1178000,
    "change": 23000,
    "change_pct": 1.99,
-   "traded_at": "2026-12-16T16:35:24+09:00",
-   "status": "OPEN",
+   "traded_at": "2026-12-16T20:00:00+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
    "code": "032620",
    "name": "GC메디아이",
    "market": "KOSDAQ",
-   "price": 3625,
-   "change": 485,
-   "change_pct": 15.45,
-   "traded_at": "2026-12-16T16:35:20+09:00",
-   "status": "OPEN",
+   "price": 3630,
+   "change": 490,
+   "change_pct": 15.61,
+   "traded_at": "2026-12-16T20:00:22+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
    "code": "104620",
    "name": "노랑풍선",
    "market": "KOSDAQ",
-   "price": 3940,
-   "change": -180,
-   "change_pct": -4.37,
-   "traded_at": "2026-12-16T16:35:22+09:00",
-   "status": "OPEN",
+   "price": 3915,
+   "change": -205,
+   "change_pct": -4.98,
+   "traded_at": "2026-12-16T20:00:22+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
    "code": "189300",
    "name": "인텔리안테크",
    "market": "KOSDAQ",
-   "price": 60600,
-   "change": -3300,
-   "change_pct": -5.16,
-   "traded_at": "2026-12-16T16:35:22+09:00",
-   "status": "OPEN",
+   "price": 60700,
+   "change": -3200,
+   "change_pct": -5.01,
+   "traded_at": "2026-12-16T19:59:23+09:00",
+   "status": "CLOSE",
    "source": "naver"
   }
  ]
