@@ -29,9 +29,9 @@
  },
  {
   "week_resets_at": "2026-12-21T06:00+09:00",
-  "used_pct": 30.0,
-  "fable_used_pct": 57.0,
-  "samples": 25,
-  "last_recorded": "2026-12-18T11:20+09:00"
+  "used_pct": 33.0,
+  "fable_used_pct": 63.0,
+  "samples": 26,
+  "last_recorded": "2026-12-18T16:40+09:00"
  }
 ]
