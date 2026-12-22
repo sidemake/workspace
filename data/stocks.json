@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:13+09:00",
+ "updated": "2026-12-22T13:26+09:00",
  "items": [
   {
    "code": "100220",
@@ -8,7 +8,7 @@
    "price": 5310,
    "change": -40,
    "change_pct": -0.75,
-   "traded_at": "2026-12-22T13:13:17+09:00",
+   "traded_at": "2026-12-22T13:26:24+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -16,10 +16,10 @@
    "code": "005930",
    "name": "삼성전자",
    "market": "KOSPI",
-   "price": 179600,
-   "change": -6000,
-   "change_pct": -3.23,
-   "traded_at": "2026-12-22T13:13:00+09:00",
+   "price": 178800,
+   "change": -6800,
+   "change_pct": -3.66,
+   "traded_at": "2026-12-22T13:26:00+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -27,10 +27,10 @@
    "code": "000660",
    "name": "SK하이닉스",
    "market": "KOSPI",
-   "price": 1182000,
-   "change": -65000,
-   "change_pct": -5.21,
-   "traded_at": "2026-12-22T13:13:16+09:00",
+   "price": 1184000,
+   "change": -63000,
+   "change_pct": -5.05,
+   "traded_at": "2026-12-22T13:26:00+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -41,7 +41,7 @@
    "price": 4415,
    "change": -235,
    "change_pct": -5.05,
-   "traded_at": "2026-12-22T13:13:20+09:00",
+   "traded_at": "2026-12-22T13:26:21+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -49,10 +49,10 @@
    "code": "104620",
    "name": "노랑풍선",
    "market": "KOSDAQ",
-   "price": 3765,
-   "change": -95,
-   "change_pct": -2.46,
-   "traded_at": "2026-12-22T13:13:21+09:00",
+   "price": 3760,
+   "change": -100,
+   "change_pct": -2.59,
+   "traded_at": "2026-12-22T13:26:20+09:00",
    "status": "OPEN",
    "source": "naver"
   },
@@ -60,10 +60,10 @@
    "code": "189300",
    "name": "인텔리안테크",
    "market": "KOSDAQ",
-   "price": 71500,
-   "change": 5300,
-   "change_pct": 8.01,
-   "traded_at": "2026-12-22T13:13:16+09:00",
+   "price": 71700,
+   "change": 5500,
+   "change_pct": 8.31,
+   "traded_at": "2026-12-22T13:26:23+09:00",
    "status": "OPEN",
    "source": "naver"
   }
