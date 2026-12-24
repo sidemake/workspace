@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:54+09:00",
+ "updated": "2026-12-24T21:07+09:00",
  "items": [
   {
    "code": "100220",
@@ -8,8 +8,8 @@
    "price": 5330,
    "change": 40,
    "change_pct": 0.76,
-   "traded_at": "2026-12-24T19:53:23+09:00",
-   "status": "OPEN",
+   "traded_at": "2026-12-24T20:20:24+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
@@ -19,8 +19,8 @@
    "price": 183900,
    "change": 3100,
    "change_pct": 1.71,
-   "traded_at": "2026-12-24T19:53:23+09:00",
-   "status": "OPEN",
+   "traded_at": "2026-12-24T20:20:23+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
@@ -30,8 +30,8 @@
    "price": 1175000,
    "change": -2000,
    "change_pct": -0.17,
-   "traded_at": "2026-12-24T19:53:26+09:00",
-   "status": "OPEN",
+   "traded_at": "2026-12-24T20:20:24+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
@@ -41,8 +41,8 @@
    "price": 4100,
    "change": -175,
    "change_pct": -4.09,
-   "traded_at": "2026-12-24T19:53:21+09:00",
-   "status": "OPEN",
+   "traded_at": "2026-12-24T20:20:21+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
@@ -52,19 +52,19 @@
    "price": 3660,
    "change": -105,
    "change_pct": -2.79,
-   "traded_at": "2026-12-24T19:53:22+09:00",
-   "status": "OPEN",
+   "traded_at": "2026-12-24T20:20:21+09:00",
+   "status": "CLOSE",
    "source": "naver"
   },
   {
    "code": "189300",
    "name": "인텔리안테크",
    "market": "KOSDAQ",
-   "price": 70000,
-   "change": -300,
-   "change_pct": -0.43,
-   "traded_at": "2026-12-24T19:53:22+09:00",
-   "status": "OPEN",
+   "price": 69800,
+   "change": -500,
+   "change_pct": -0.71,
+   "traded_at": "2026-12-24T20:20:23+09:00",
+   "status": "CLOSE",
    "source": "naver"
   }
  ]
