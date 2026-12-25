@@ -1616,5 +1616,14 @@
   "seven_day_resets_at": "2026-12-28T06:00+09:00",
   "fable_week_pct": 17.0,
   "fable_week_resets_at": "2026-12-28T06:00+09:00"
+ },
+ {
+  "t": "2026-12-26T04:15+09:00",
+  "five_hour_pct": 0,
+  "five_hour_resets_at": "2026-12-26T06:00+09:00",
+  "seven_day_pct": 19.0,
+  "seven_day_resets_at": "2026-12-28T06:00+09:00",
+  "fable_week_pct": 17.0,
+  "fable_week_resets_at": "2026-12-28T06:00+09:00"
  }
 ]
