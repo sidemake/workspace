@@ -40,5 +40,12 @@
   "fable_used_pct": 18.0,
   "samples": 43,
   "last_recorded": "2026-12-28T03:24+09:00"
+ },
+ {
+  "week_resets_at": "2027-01-04T06:00+09:00",
+  "used_pct": 0,
+  "fable_used_pct": 0,
+  "samples": 1,
+  "last_recorded": "2026-12-28T09:00+09:00"
  }
 ]
